@@ -1,28 +1,23 @@
-/**
- * Sample React Native App
- * https://github.com/facebook/react-native
- *
- * @format
- */
 
-import { NewAppScreen } from '@react-native/new-app-screen';
-import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
+import { Provider as ReduxProvider, useDispatch, useSelector } from 'react-redux';
+
+import './global.css'
+import SplashScreen from './src/screens/splashScreens/SplashScreen';
+import LoginScreen from './src/screens/authScreens/LoginScreen';
+import { NavigationContainer } from '@react-navigation/native';
+import React from 'react';
+import { store } from './src/store/store';
+import MainNavigation from './src/navigator/MainNavigation';
 
 function App() {
-  const isDarkMode = useColorScheme() === 'dark';
 
   return (
-    <View style={styles.container}>
-      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <NewAppScreen templateFileName="App.tsx" />
-    </View>
+    <ReduxProvider store={store}>
+      <NavigationContainer>
+        <MainNavigation />
+      </NavigationContainer>
+    </ReduxProvider>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
-});
 
 export default App;

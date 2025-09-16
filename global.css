@@ -1,0 +1,1524 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f7f6f6;
+  --foreground: #171717;
+
+  /* Primary colors base RGB */
+  --primary-rgb: 15, 201, 159;
+  --darkgreen-primary-rgb: 7, 128, 123;
+  --yellow-primary-rgb: 246, 187, 46;
+  --primary-green-rgb: 10, 201, 10;
+  --red-primary-rgb: 255, 62, 62;
+  --dark-primary-rgb: 49, 49, 49;
+  --secondary-rgb: 102, 102, 102;
+  /* Opacity variants 0.1 to 1.0 */
+
+  /* --primary */
+  --primary-10: rgba(var(--primary-rgb), 0.1);
+  --primary-20: rgba(var(--primary-rgb), 0.2);
+  --primary-30: rgba(var(--primary-rgb), 0.3);
+  --primary-40: rgba(var(--primary-rgb), 0.4);
+  --primary-50: rgba(var(--primary-rgb), 0.5);
+  --primary-60: rgba(var(--primary-rgb), 0.6);
+  --primary-70: rgba(var(--primary-rgb), 0.7);
+  --primary-80: rgba(var(--primary-rgb), 0.8);
+  --primary-90: rgba(var(--primary-rgb), 0.9);
+  --primary-100: rgba(var(--primary-rgb), 1);
+
+  /* --darkgreen-primary */
+  --darkgreen-primary-10: rgba(var(--darkgreen-primary-rgb), 0.1);
+  --darkgreen-primary-20: rgba(var(--darkgreen-primary-rgb), 0.2);
+  --darkgreen-primary-30: rgba(var(--darkgreen-primary-rgb), 0.3);
+  --darkgreen-primary-40: rgba(var(--darkgreen-primary-rgb), 0.4);
+  --darkgreen-primary-50: rgba(var(--darkgreen-primary-rgb), 0.5);
+  --darkgreen-primary-60: rgba(var(--darkgreen-primary-rgb), 0.6);
+  --darkgreen-primary-70: rgba(var(--darkgreen-primary-rgb), 0.7);
+  --darkgreen-primary-80: rgba(var(--darkgreen-primary-rgb), 0.8);
+  --darkgreen-primary-90: rgba(var(--darkgreen-primary-rgb), 0.9);
+  --darkgreen-primary-100: rgba(var(--darkgreen-primary-rgb), 1);
+
+  /* --yellow-primary */
+  --yellow-primary-10: rgba(var(--yellow-primary-rgb), 0.1);
+  --yellow-primary-20: rgba(var(--yellow-primary-rgb), 0.2);
+  --yellow-primary-30: rgba(var(--yellow-primary-rgb), 0.3);
+  --yellow-primary-40: rgba(var(--yellow-primary-rgb), 0.4);
+  --yellow-primary-50: rgba(var(--yellow-primary-rgb), 0.5);
+  --yellow-primary-60: rgba(var(--yellow-primary-rgb), 0.6);
+  --yellow-primary-70: rgba(var(--yellow-primary-rgb), 0.7);
+  --yellow-primary-80: rgba(var(--yellow-primary-rgb), 0.8);
+  --yellow-primary-90: rgba(var(--yellow-primary-rgb), 0.9);
+  --yellow-primary-100: rgba(var(--yellow-primary-rgb), 1);
+
+  /* --primary-green */
+  --primary-green-10: rgba(var(--primary-green-rgb), 0.1);
+  --primary-green-20: rgba(var(--primary-green-rgb), 0.2);
+  --primary-green-30: rgba(var(--primary-green-rgb), 0.3);
+  --primary-green-40: rgba(var(--primary-green-rgb), 0.4);
+  --primary-green-50: rgba(var(--primary-green-rgb), 0.5);
+  --primary-green-60: rgba(var(--primary-green-rgb), 0.6);
+  --primary-green-70: rgba(var(--primary-green-rgb), 0.7);
+  --primary-green-80: rgba(var(--primary-green-rgb), 0.8);
+  --primary-green-90: rgba(var(--primary-green-rgb), 0.9);
+  --primary-green-100: rgba(var(--primary-green-rgb), 1);
+
+  /* --red-primary */
+  --red-primary-10: rgba(var(--red-primary-rgb), 0.1);
+  --red-primary-20: rgba(var(--red-primary-rgb), 0.2);
+  --red-primary-30: rgba(var(--red-primary-rgb), 0.3);
+  --red-primary-40: rgba(var(--red-primary-rgb), 0.4);
+  --red-primary-50: rgba(var(--red-primary-rgb), 0.5);
+  --red-primary-60: rgba(var(--red-primary-rgb), 0.6);
+  --red-primary-70: rgba(var(--red-primary-rgb), 0.7);
+  --red-primary-80: rgba(var(--red-primary-rgb), 0.8);
+  --red-primary-90: rgba(var(--red-primary-rgb), 0.9);
+  --red-primary-100: rgba(var(--red-primary-rgb), 1);
+
+  /* --dark-primary */
+  --dark-primary-10: rgba(var(--dark-primary-rgb), 0.1);
+  --dark-primary-20: rgba(var(--dark-primary-rgb), 0.2);
+  --dark-primary-30: rgba(var(--dark-primary-rgb), 0.3);
+  --dark-primary-40: rgba(var(--dark-primary-rgb), 0.4);
+  --dark-primary-50: rgba(var(--dark-primary-rgb), 0.5);
+  --dark-primary-60: rgba(var(--dark-primary-rgb), 0.6);
+  --dark-primary-70: rgba(var(--dark-primary-rgb), 0.7);
+  --dark-primary-80: rgba(var(--dark-primary-rgb), 0.8);
+  --dark-primary-90: rgba(var(--dark-primary-rgb), 0.9);
+  --dark-primary-100: rgba(var(--dark-primary-rgb), 1);
+
+  /* --secondary */
+  --secondary-10: rgba(var(--secondary-rgb), 0.1);
+  --secondary-20: rgba(var(--secondary-rgb), 0.2);
+  --secondary-30: rgba(var(--secondary-rgb), 0.3);
+  --secondary-40: rgba(var(--secondary-rgb), 0.4);
+  --secondary-50: rgba(var(--secondary-rgb), 0.5);
+  --secondary-60: rgba(var(--secondary-rgb), 0.6);
+  --secondary-70: rgba(var(--secondary-rgb), 0.7);
+  --secondary-80: rgba(var(--secondary-rgb), 0.8);
+  --secondary-90: rgba(var(--secondary-rgb), 0.9);
+  --secondary-100: rgba(var(--secondary-rgb), 1);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #ededed;
+    --foreground: #0a0a0a;
+  }
+}
+
+body {
+  font-family: 'Raleway', sans-serif;
+}
+
+/* Primary Text Utilities */
+.text-primary-10 {
+  color: var(--primary-10);
+}
+.text-primary-20 {
+  color: var(--primary-20);
+}
+.text-primary-30 {
+  color: var(--primary-30);
+}
+.text-primary-40 {
+  color: var(--primary-40);
+}
+.text-primary-50 {
+  color: var(--primary-50);
+}
+.text-primary-60 {
+  color: var(--primary-60);
+}
+.text-primary-70 {
+  color: var(--primary-70);
+}
+.text-primary-80 {
+  color: var(--primary-80);
+}
+.text-primary-90 {
+  color: var(--primary-90);
+}
+.text-primary-100 {
+  color: var(--primary-100);
+}
+
+/* Orange Primary Text Utilities */
+.text-darkgreen-primary-10 {
+  color: var(--darkgreen-primary-10);
+}
+.text-darkgreen-primary-20 {
+  color: var(--darkgreen-primary-20);
+}
+.text-darkgreen-primary-30 {
+  color: var(--darkgreen-primary-30);
+}
+.text-darkgreen-primary-40 {
+  color: var(--darkgreen-primary-40);
+}
+.text-darkgreen-primary-50 {
+  color: var(--darkgreen-primary-50);
+}
+.text-darkgreen-primary-60 {
+  color: var(--darkgreen-primary-60);
+}
+.text-darkgreen-primary-70 {
+  color: var(--darkgreen-primary-70);
+}
+.text-darkgreen-primary-80 {
+  color: var(--darkgreen-primary-80);
+}
+.text-darkgreen-primary-90 {
+  color: var(--darkgreen-primary-90);
+}
+.text-darkgreen-primary-100 {
+  color: var(--darkgreen-primary-100);
+}
+
+/* Purple Primary Text Utilities */
+.text-yellow-primary-10 {
+  color: var(--yellow-primary-10);
+}
+.text-yellow-primary-20 {
+  color: var(--yellow-primary-20);
+}
+.text-yellow-primary-30 {
+  color: var(--yellow-primary-30);
+}
+.text-yellow-primary-40 {
+  color: var(--yellow-primary-40);
+}
+.text-yellow-primary-50 {
+  color: var(--yellow-primary-50);
+}
+.text-yellow-primary-60 {
+  color: var(--yellow-primary-60);
+}
+.text-yellow-primary-70 {
+  color: var(--yellow-primary-70);
+}
+.text-yellow-primary-80 {
+  color: var(--yellow-primary-80);
+}
+.text-yellow-primary-90 {
+  color: var(--yellow-primary-90);
+}
+.text-yellow-primary-100 {
+  color: var(--yellow-primary-100);
+}
+
+/* Primary Green Text Utilities */
+.text-primary-green-10 {
+  color: var(--primary-green-10);
+}
+.text-primary-green-20 {
+  color: var(--primary-green-20);
+}
+.text-primary-green-30 {
+  color: var(--primary-green-30);
+}
+.text-primary-green-40 {
+  color: var(--primary-green-40);
+}
+.text-primary-green-50 {
+  color: var(--primary-green-50);
+}
+.text-primary-green-60 {
+  color: var(--primary-green-60);
+}
+.text-primary-green-70 {
+  color: var(--primary-green-70);
+}
+.text-primary-green-80 {
+  color: var(--primary-green-80);
+}
+.text-primary-green-90 {
+  color: var(--primary-green-90);
+}
+.text-primary-green-100 {
+  color: var(--primary-green-100);
+}
+
+/* Red Primary Text Utilities */
+.text-red-primary-10 {
+  color: var(--red-primary-10);
+}
+.text-red-primary-20 {
+  color: var(--red-primary-20);
+}
+.text-red-primary-30 {
+  color: var(--red-primary-30);
+}
+.text-red-primary-40 {
+  color: var(--red-primary-40);
+}
+.text-red-primary-50 {
+  color: var(--red-primary-50);
+}
+.text-red-primary-60 {
+  color: var(--red-primary-60);
+}
+.text-red-primary-70 {
+  color: var(--red-primary-70);
+}
+.text-red-primary-80 {
+  color: var(--red-primary-80);
+}
+.text-red-primary-90 {
+  color: var(--red-primary-90);
+}
+.text-red-primary-100 {
+  color: var(--red-primary-100);
+}
+
+/* Dark Primary Text Utilities */
+.text-dark-primary-10 {
+  color: var(--dark-primary-10);
+}
+.text-dark-primary-20 {
+  color: var(--dark-primary-20);
+}
+.text-dark-primary-30 {
+  color: var(--dark-primary-30);
+}
+.text-dark-primary-40 {
+  color: var(--dark-primary-40);
+}
+.text-dark-primary-50 {
+  color: var(--dark-primary-50);
+}
+.text-dark-primary-60 {
+  color: var(--dark-primary-60);
+}
+.text-dark-primary-70 {
+  color: var(--dark-primary-70);
+}
+.text-dark-primary-80 {
+  color: var(--dark-primary-80);
+}
+.text-dark-primary-90 {
+  color: var(--dark-primary-90);
+}
+.text-dark-primary-100 {
+  color: var(--dark-primary-100);
+}
+
+/* Secondary Text Utilities */
+.text-secondary-10 {
+  color: var(--secondary-10);
+}
+.text-secondary-20 {
+  color: var(--secondary-20);
+}
+.text-secondary-30 {
+  color: var(--secondary-30);
+}
+.text-secondary-40 {
+  color: var(--secondary-40);
+}
+.text-secondary-50 {
+  color: var(--secondary-50);
+}
+.text-secondary-60 {
+  color: var(--secondary-60);
+}
+.text-secondary-70 {
+  color: var(--secondary-70);
+}
+.text-secondary-80 {
+  color: var(--secondary-80);
+}
+.text-secondary-90 {
+  color: var(--secondary-90);
+}
+.text-secondary-100 {
+  color: var(--secondary-100);
+}
+
+/* similarly for yellow, green, red, dark, secondary... */
+/* Primary Background Utilities */
+.bg-primary-10 {
+  background-color: var(--primary-10);
+}
+.bg-primary-20 {
+  background-color: var(--primary-20);
+}
+.bg-primary-30 {
+  background-color: var(--primary-30);
+}
+.bg-primary-40 {
+  background-color: var(--primary-40);
+}
+.bg-primary-50 {
+  background-color: var(--primary-50);
+}
+.bg-primary-60 {
+  background-color: var(--primary-60);
+}
+.bg-primary-70 {
+  background-color: var(--primary-70);
+}
+.bg-primary-80 {
+  background-color: var(--primary-80);
+}
+.bg-primary-90 {
+  background-color: var(--primary-90);
+}
+.bg-primary-100 {
+  background-color: var(--primary-100);
+}
+
+/* Purple Primary Background Utilities */
+.bg-yellow-primary-10 {
+  background-color: var(--yellow-primary-10);
+}
+.bg-yellow-primary-20 {
+  background-color: var(--yellow-primary-20);
+}
+.bg-yellow-primary-30 {
+  background-color: var(--yellow-primary-30);
+}
+.bg-yellow-primary-40 {
+  background-color: var(--yellow-primary-40);
+}
+.bg-yellow-primary-50 {
+  background-color: var(--yellow-primary-50);
+}
+.bg-yellow-primary-60 {
+  background-color: var(--yellow-primary-60);
+}
+.bg-yellow-primary-70 {
+  background-color: var(--yellow-primary-70);
+}
+.bg-yellow-primary-80 {
+  background-color: var(--yellow-primary-80);
+}
+.bg-yellow-primary-90 {
+  background-color: var(--yellow-primary-90);
+}
+.bg-yellow-primary-100 {
+  background-color: var(--yellow-primary-100);
+}
+
+/* Primary Green Background Utilities */
+.bg-primary-green-10 {
+  background-color: var(--primary-green-10);
+}
+.bg-primary-green-20 {
+  background-color: var(--primary-green-20);
+}
+.bg-primary-green-30 {
+  background-color: var(--primary-green-30);
+}
+.bg-primary-green-40 {
+  background-color: var(--primary-green-40);
+}
+.bg-primary-green-50 {
+  background-color: var(--primary-green-50);
+}
+.bg-primary-green-60 {
+  background-color: var(--primary-green-60);
+}
+.bg-primary-green-70 {
+  background-color: var(--primary-green-70);
+}
+.bg-primary-green-80 {
+  background-color: var(--primary-green-80);
+}
+.bg-primary-green-90 {
+  background-color: var(--primary-green-90);
+}
+.bg-primary-green-100 {
+  background-color: var(--primary-green-100);
+}
+
+/* Red Primary Background Utilities */
+.bg-red-primary-10 {
+  background-color: var(--red-primary-10);
+}
+.bg-red-primary-20 {
+  background-color: var(--red-primary-20);
+}
+.bg-red-primary-30 {
+  background-color: var(--red-primary-30);
+}
+.bg-red-primary-40 {
+  background-color: var(--red-primary-40);
+}
+.bg-red-primary-50 {
+  background-color: var(--red-primary-50);
+}
+.bg-red-primary-60 {
+  background-color: var(--red-primary-60);
+}
+.bg-red-primary-70 {
+  background-color: var(--red-primary-70);
+}
+.bg-red-primary-80 {
+  background-color: var(--red-primary-80);
+}
+.bg-red-primary-90 {
+  background-color: var(--red-primary-90);
+}
+.bg-red-primary-100 {
+  background-color: var(--red-primary-100);
+}
+
+/* Dark Primary Background Utilities */
+.bg-dark-primary-10 {
+  background-color: var(--dark-primary-10);
+}
+.bg-dark-primary-20 {
+  background-color: var(--dark-primary-20);
+}
+.bg-dark-primary-30 {
+  background-color: var(--dark-primary-30);
+}
+.bg-dark-primary-40 {
+  background-color: var(--dark-primary-40);
+}
+.bg-dark-primary-50 {
+  background-color: var(--dark-primary-50);
+}
+.bg-dark-primary-60 {
+  background-color: var(--dark-primary-60);
+}
+.bg-dark-primary-70 {
+  background-color: var(--dark-primary-70);
+}
+.bg-dark-primary-80 {
+  background-color: var(--dark-primary-80);
+}
+.bg-dark-primary-90 {
+  background-color: var(--dark-primary-90);
+}
+.bg-dark-primary-100 {
+  background-color: var(--dark-primary-100);
+}
+
+/* Secondary Background Utilities */
+.bg-secondary-10 {
+  background-color: var(--secondary-10);
+}
+.bg-secondary-20 {
+  background-color: var(--secondary-20);
+}
+.bg-secondary-30 {
+  background-color: var(--secondary-30);
+}
+.bg-secondary-40 {
+  background-color: var(--secondary-40);
+}
+.bg-secondary-50 {
+  background-color: var(--secondary-50);
+}
+.bg-secondary-60 {
+  background-color: var(--secondary-60);
+}
+.bg-secondary-70 {
+  background-color: var(--secondary-70);
+}
+.bg-secondary-80 {
+  background-color: var(--secondary-80);
+}
+.bg-secondary-90 {
+  background-color: var(--secondary-90);
+}
+.bg-secondary-100 {
+  background-color: var(--secondary-100);
+}
+
+/* Orange Primary Background Utilities */
+.bg-darkgreen-primary-10 {
+  background-color: var(--darkgreen-primary-10);
+}
+.bg-darkgreen-primary-20 {
+  background-color: var(--darkgreen-primary-20);
+}
+.bg-darkgreen-primary-30 {
+  background-color: var(--darkgreen-primary-30);
+}
+.bg-darkgreen-primary-40 {
+  background-color: var(--darkgreen-primary-40);
+}
+.bg-darkgreen-primary-50 {
+  background-color: var(--darkgreen-primary-50);
+}
+.bg-darkgreen-primary-60 {
+  background-color: var(--darkgreen-primary-60);
+}
+.bg-darkgreen-primary-70 {
+  background-color: var(--darkgreen-primary-70);
+}
+.bg-darkgreen-primary-80 {
+  background-color: var(--darkgreen-primary-80);
+}
+.bg-darkgreen-primary-90 {
+  background-color: var(--darkgreen-primary-90);
+}
+.bg-darkgreen-primary-100 {
+  background-color: var(--darkgreen-primary-100);
+}
+
+/* similarly for other colors */
+/* Primary Border Utilities */
+.border-primary-10 {
+  border-color: var(--primary-10);
+}
+.border-primary-20 {
+  border-color: var(--primary-20);
+}
+.border-primary-30 {
+  border-color: var(--primary-30);
+}
+.border-primary-40 {
+  border-color: var(--primary-40);
+}
+.border-primary-50 {
+  border-color: var(--primary-50);
+}
+.border-primary-60 {
+  border-color: var(--primary-60);
+}
+.border-primary-70 {
+  border-color: var(--primary-70);
+}
+.border-primary-80 {
+  border-color: var(--primary-80);
+}
+.border-primary-90 {
+  border-color: var(--primary-90);
+}
+.border-primary-100 {
+  border-color: var(--primary-100);
+}
+
+/* Purple Primary Border Utilities */
+.border-yellow-primary-10 {
+  border-color: var(--yellow-primary-10);
+}
+.border-yellow-primary-20 {
+  border-color: var(--yellow-primary-20);
+}
+.border-yellow-primary-30 {
+  border-color: var(--yellow-primary-30);
+}
+.border-yellow-primary-40 {
+  border-color: var(--yellow-primary-40);
+}
+.border-yellow-primary-50 {
+  border-color: var(--yellow-primary-50);
+}
+.border-yellow-primary-60 {
+  border-color: var(--yellow-primary-60);
+}
+.border-yellow-primary-70 {
+  border-color: var(--yellow-primary-70);
+}
+.border-yellow-primary-80 {
+  border-color: var(--yellow-primary-80);
+}
+.border-yellow-primary-90 {
+  border-color: var(--yellow-primary-90);
+}
+.border-yellow-primary-100 {
+  border-color: var(--yellow-primary-100);
+}
+
+/* Primary Green Border Utilities */
+.border-primary-green-10 {
+  border-color: var(--primary-green-10);
+}
+.border-primary-green-20 {
+  border-color: var(--primary-green-20);
+}
+.border-primary-green-30 {
+  border-color: var(--primary-green-30);
+}
+.border-primary-green-40 {
+  border-color: var(--primary-green-40);
+}
+.border-primary-green-50 {
+  border-color: var(--primary-green-50);
+}
+.border-primary-green-60 {
+  border-color: var(--primary-green-60);
+}
+.border-primary-green-70 {
+  border-color: var(--primary-green-70);
+}
+.border-primary-green-80 {
+  border-color: var(--primary-green-80);
+}
+.border-primary-green-90 {
+  border-color: var(--primary-green-90);
+}
+.border-primary-green-100 {
+  border-color: var(--primary-green-100);
+}
+
+/* Red Primary Border Utilities */
+.border-red-primary-10 {
+  border-color: var(--red-primary-10);
+}
+.border-red-primary-20 {
+  border-color: var(--red-primary-20);
+}
+.border-red-primary-30 {
+  border-color: var(--red-primary-30);
+}
+.border-red-primary-40 {
+  border-color: var(--red-primary-40);
+}
+.border-red-primary-50 {
+  border-color: var(--red-primary-50);
+}
+.border-red-primary-60 {
+  border-color: var(--red-primary-60);
+}
+.border-red-primary-70 {
+  border-color: var(--red-primary-70);
+}
+.border-red-primary-80 {
+  border-color: var(--red-primary-80);
+}
+.border-red-primary-90 {
+  border-color: var(--red-primary-90);
+}
+.border-red-primary-100 {
+  border-color: var(--red-primary-100);
+}
+
+/* Dark Primary Border Utilities */
+.border-dark-primary-10 {
+  border-color: var(--dark-primary-10);
+}
+.border-dark-primary-20 {
+  border-color: var(--dark-primary-20);
+}
+.border-dark-primary-30 {
+  border-color: var(--dark-primary-30);
+}
+.border-dark-primary-40 {
+  border-color: var(--dark-primary-40);
+}
+.border-dark-primary-50 {
+  border-color: var(--dark-primary-50);
+}
+.border-dark-primary-60 {
+  border-color: var(--dark-primary-60);
+}
+.border-dark-primary-70 {
+  border-color: var(--dark-primary-70);
+}
+.border-dark-primary-80 {
+  border-color: var(--dark-primary-80);
+}
+.border-dark-primary-90 {
+  border-color: var(--dark-primary-90);
+}
+.border-dark-primary-100 {
+  border-color: var(--dark-primary-100);
+}
+
+/* Secondary Border Utilities */
+.border-secondary-10 {
+  border-color: var(--secondary-10);
+}
+.border-secondary-20 {
+  border-color: var(--secondary-20);
+}
+.border-secondary-30 {
+  border-color: var(--secondary-30);
+}
+.border-secondary-40 {
+  border-color: var(--secondary-40);
+}
+.border-secondary-50 {
+  border-color: var(--secondary-50);
+}
+.border-secondary-60 {
+  border-color: var(--secondary-60);
+}
+.border-secondary-70 {
+  border-color: var(--secondary-70);
+}
+.border-secondary-80 {
+  border-color: var(--secondary-80);
+}
+.border-secondary-90 {
+  border-color: var(--secondary-90);
+}
+.border-secondary-100 {
+  border-color: var(--secondary-100);
+}
+
+/* Orange Primary Border Utilities */
+.border-darkgreen-primary-10 {
+  border-color: var(--darkgreen-primary-10);
+}
+.border-darkgreen-primary-20 {
+  border-color: var(--darkgreen-primary-20);
+}
+.border-darkgreen-primary-30 {
+  border-color: var(--darkgreen-primary-30);
+}
+.border-darkgreen-primary-40 {
+  border-color: var(--darkgreen-primary-40);
+}
+.border-darkgreen-primary-50 {
+  border-color: var(--darkgreen-primary-50);
+}
+.border-darkgreen-primary-60 {
+  border-color: var(--darkgreen-primary-60);
+}
+.border-darkgreen-primary-70 {
+  border-color: var(--darkgreen-primary-70);
+}
+.border-darkgreen-primary-80 {
+  border-color: var(--darkgreen-primary-80);
+}
+.border-darkgreen-primary-90 {
+  border-color: var(--darkgreen-primary-90);
+}
+.border-darkgreen-primary-100 {
+  border-color: var(--darkgreen-primary-100);
+}
+/* Purple Primary Scrollbar Thumb */
+.scrollbar-yellow-primary-10::-webkit-scrollbar-thumb {
+  background-color: var(--yellow-primary-10);
+}
+.scrollbar-yellow-primary-20::-webkit-scrollbar-thumb {
+  background-color: var(--yellow-primary-20);
+}
+.scrollbar-yellow-primary-30::-webkit-scrollbar-thumb {
+  background-color: var(--yellow-primary-30);
+}
+.scrollbar-yellow-primary-40::-webkit-scrollbar-thumb {
+  background-color: var(--yellow-primary-40);
+}
+.scrollbar-yellow-primary-50::-webkit-scrollbar-thumb {
+  background-color: var(--yellow-primary-50);
+}
+.scrollbar-yellow-primary-60::-webkit-scrollbar-thumb {
+  background-color: var(--yellow-primary-60);
+}
+.scrollbar-yellow-primary-70::-webkit-scrollbar-thumb {
+  background-color: var(--yellow-primary-70);
+}
+.scrollbar-yellow-primary-80::-webkit-scrollbar-thumb {
+  background-color: var(--yellow-primary-80);
+}
+.scrollbar-yellow-primary-90::-webkit-scrollbar-thumb {
+  background-color: var(--yellow-primary-90);
+}
+.scrollbar-yellow-primary-100::-webkit-scrollbar-thumb {
+  background-color: var(--yellow-primary-100);
+}
+
+.scrollbar-yellow-primary-10 {
+  scrollbar-color: var(--yellow-primary-10) transparent;
+}
+.scrollbar-yellow-primary-20 {
+  scrollbar-color: var(--yellow-primary-20) transparent;
+}
+.scrollbar-yellow-primary-30 {
+  scrollbar-color: var(--yellow-primary-30) transparent;
+}
+.scrollbar-yellow-primary-40 {
+  scrollbar-color: var(--yellow-primary-40) transparent;
+}
+.scrollbar-yellow-primary-50 {
+  scrollbar-color: var(--yellow-primary-50) transparent;
+}
+.scrollbar-yellow-primary-60 {
+  scrollbar-color: var(--yellow-primary-60) transparent;
+}
+.scrollbar-yellow-primary-70 {
+  scrollbar-color: var(--yellow-primary-70) transparent;
+}
+.scrollbar-yellow-primary-80 {
+  scrollbar-color: var(--yellow-primary-80) transparent;
+}
+.scrollbar-yellow-primary-90 {
+  scrollbar-color: var(--yellow-primary-90) transparent;
+}
+.scrollbar-yellow-primary-100 {
+  scrollbar-color: var(--yellow-primary-100) transparent;
+}
+
+/* Primary Green Scrollbar Thumb */
+.scrollbar-primary-green-10::-webkit-scrollbar-thumb {
+  background-color: var(--primary-green-10);
+}
+.scrollbar-primary-green-20::-webkit-scrollbar-thumb {
+  background-color: var(--primary-green-20);
+}
+.scrollbar-primary-green-30::-webkit-scrollbar-thumb {
+  background-color: var(--primary-green-30);
+}
+.scrollbar-primary-green-40::-webkit-scrollbar-thumb {
+  background-color: var(--primary-green-40);
+}
+.scrollbar-primary-green-50::-webkit-scrollbar-thumb {
+  background-color: var(--primary-green-50);
+}
+.scrollbar-primary-green-60::-webkit-scrollbar-thumb {
+  background-color: var(--primary-green-60);
+}
+.scrollbar-primary-green-70::-webkit-scrollbar-thumb {
+  background-color: var(--primary-green-70);
+}
+.scrollbar-primary-green-80::-webkit-scrollbar-thumb {
+  background-color: var(--primary-green-80);
+}
+.scrollbar-primary-green-90::-webkit-scrollbar-thumb {
+  background-color: var(--primary-green-90);
+}
+.scrollbar-primary-green-100::-webkit-scrollbar-thumb {
+  background-color: var(--primary-green-100);
+}
+
+.scrollbar-primary-green-10 {
+  scrollbar-color: var(--primary-green-10) transparent;
+}
+.scrollbar-primary-green-20 {
+  scrollbar-color: var(--primary-green-20) transparent;
+}
+.scrollbar-primary-green-30 {
+  scrollbar-color: var(--primary-green-30) transparent;
+}
+.scrollbar-primary-green-40 {
+  scrollbar-color: var(--primary-green-40) transparent;
+}
+.scrollbar-primary-green-50 {
+  scrollbar-color: var(--primary-green-50) transparent;
+}
+.scrollbar-primary-green-60 {
+  scrollbar-color: var(--primary-green-60) transparent;
+}
+.scrollbar-primary-green-70 {
+  scrollbar-color: var(--primary-green-70) transparent;
+}
+.scrollbar-primary-green-80 {
+  scrollbar-color: var(--primary-green-80) transparent;
+}
+.scrollbar-primary-green-90 {
+  scrollbar-color: var(--primary-green-90) transparent;
+}
+.scrollbar-primary-green-100 {
+  scrollbar-color: var(--primary-green-100) transparent;
+}
+
+/* Red Primary Scrollbar Thumb */
+.scrollbar-red-primary-10::-webkit-scrollbar-thumb {
+  background-color: var(--red-primary-10);
+}
+.scrollbar-red-primary-20::-webkit-scrollbar-thumb {
+  background-color: var(--red-primary-20);
+}
+.scrollbar-red-primary-30::-webkit-scrollbar-thumb {
+  background-color: var(--red-primary-30);
+}
+.scrollbar-red-primary-40::-webkit-scrollbar-thumb {
+  background-color: var(--red-primary-40);
+}
+.scrollbar-red-primary-50::-webkit-scrollbar-thumb {
+  background-color: var(--red-primary-50);
+}
+.scrollbar-red-primary-60::-webkit-scrollbar-thumb {
+  background-color: var(--red-primary-60);
+}
+.scrollbar-red-primary-70::-webkit-scrollbar-thumb {
+  background-color: var(--red-primary-70);
+}
+.scrollbar-red-primary-80::-webkit-scrollbar-thumb {
+  background-color: var(--red-primary-80);
+}
+.scrollbar-red-primary-90::-webkit-scrollbar-thumb {
+  background-color: var(--red-primary-90);
+}
+.scrollbar-red-primary-100::-webkit-scrollbar-thumb {
+  background-color: var(--red-primary-100);
+}
+
+.scrollbar-red-primary-10 {
+  scrollbar-color: var(--red-primary-10) transparent;
+}
+.scrollbar-red-primary-20 {
+  scrollbar-color: var(--red-primary-20) transparent;
+}
+.scrollbar-red-primary-30 {
+  scrollbar-color: var(--red-primary-30) transparent;
+}
+.scrollbar-red-primary-40 {
+  scrollbar-color: var(--red-primary-40) transparent;
+}
+.scrollbar-red-primary-50 {
+  scrollbar-color: var(--red-primary-50) transparent;
+}
+.scrollbar-red-primary-60 {
+  scrollbar-color: var(--red-primary-60) transparent;
+}
+.scrollbar-red-primary-70 {
+  scrollbar-color: var(--red-primary-70) transparent;
+}
+.scrollbar-red-primary-80 {
+  scrollbar-color: var(--red-primary-80) transparent;
+}
+.scrollbar-red-primary-90 {
+  scrollbar-color: var(--red-primary-90) transparent;
+}
+.scrollbar-red-primary-100 {
+  scrollbar-color: var(--red-primary-100) transparent;
+}
+
+/* Dark Primary Scrollbar Thumb */
+.scrollbar-dark-primary-10::-webkit-scrollbar-thumb {
+  background-color: var(--dark-primary-10);
+}
+.scrollbar-dark-primary-20::-webkit-scrollbar-thumb {
+  background-color: var(--dark-primary-20);
+}
+.scrollbar-dark-primary-30::-webkit-scrollbar-thumb {
+  background-color: var(--dark-primary-30);
+}
+.scrollbar-dark-primary-40::-webkit-scrollbar-thumb {
+  background-color: var(--dark-primary-40);
+}
+.scrollbar-dark-primary-50::-webkit-scrollbar-thumb {
+  background-color: var(--dark-primary-50);
+}
+.scrollbar-dark-primary-60::-webkit-scrollbar-thumb {
+  background-color: var(--dark-primary-60);
+}
+.scrollbar-dark-primary-70::-webkit-scrollbar-thumb {
+  background-color: var(--dark-primary-70);
+}
+.scrollbar-dark-primary-80::-webkit-scrollbar-thumb {
+  background-color: var(--dark-primary-80);
+}
+.scrollbar-dark-primary-90::-webkit-scrollbar-thumb {
+  background-color: var(--dark-primary-90);
+}
+.scrollbar-dark-primary-100::-webkit-scrollbar-thumb {
+  background-color: var(--dark-primary-100);
+}
+
+.scrollbar-dark-primary-10 {
+  scrollbar-color: var(--dark-primary-10) transparent;
+}
+.scrollbar-dark-primary-20 {
+  scrollbar-color: var(--dark-primary-20) transparent;
+}
+.scrollbar-dark-primary-30 {
+  scrollbar-color: var(--dark-primary-30) transparent;
+}
+.scrollbar-dark-primary-40 {
+  scrollbar-color: var(--dark-primary-40) transparent;
+}
+.scrollbar-dark-primary-50 {
+  scrollbar-color: var(--dark-primary-50) transparent;
+}
+.scrollbar-dark-primary-60 {
+  scrollbar-color: var(--dark-primary-60) transparent;
+}
+.scrollbar-dark-primary-70 {
+  scrollbar-color: var(--dark-primary-70) transparent;
+}
+.scrollbar-dark-primary-80 {
+  scrollbar-color: var(--dark-primary-80) transparent;
+}
+.scrollbar-dark-primary-90 {
+  scrollbar-color: var(--dark-primary-90) transparent;
+}
+.scrollbar-dark-primary-100 {
+  scrollbar-color: var(--dark-primary-100) transparent;
+}
+
+/* Secondary Scrollbar Thumb */
+.scrollbar-secondary-10::-webkit-scrollbar-thumb {
+  background-color: var(--secondary-10);
+}
+.scrollbar-secondary-20::-webkit-scrollbar-thumb {
+  background-color: var(--secondary-20);
+}
+.scrollbar-secondary-30::-webkit-scrollbar-thumb {
+  background-color: var(--secondary-30);
+}
+.scrollbar-secondary-40::-webkit-scrollbar-thumb {
+  background-color: var(--secondary-40);
+}
+.scrollbar-secondary-50::-webkit-scrollbar-thumb {
+  background-color: var(--secondary-50);
+}
+.scrollbar-secondary-60::-webkit-scrollbar-thumb {
+  background-color: var(--secondary-60);
+}
+.scrollbar-secondary-70::-webkit-scrollbar-thumb {
+  background-color: var(--secondary-70);
+}
+.scrollbar-secondary-80::-webkit-scrollbar-thumb {
+  background-color: var(--secondary-80);
+}
+.scrollbar-secondary-90::-webkit-scrollbar-thumb {
+  background-color: var(--secondary-90);
+}
+.scrollbar-secondary-100::-webkit-scrollbar-thumb {
+  background-color: var(--secondary-100);
+}
+
+.scrollbar-secondary-10 {
+  scrollbar-color: var(--secondary-10) transparent;
+}
+.scrollbar-secondary-20 {
+  scrollbar-color: var(--secondary-20) transparent;
+}
+.scrollbar-secondary-30 {
+  scrollbar-color: var(--secondary-30) transparent;
+}
+.scrollbar-secondary-40 {
+  scrollbar-color: var(--secondary-40) transparent;
+}
+.scrollbar-secondary-50 {
+  scrollbar-color: var(--secondary-50) transparent;
+}
+.scrollbar-secondary-60 {
+  scrollbar-color: var(--secondary-60) transparent;
+}
+.scrollbar-secondary-70 {
+  scrollbar-color: var(--secondary-70) transparent;
+}
+.scrollbar-secondary-80 {
+  scrollbar-color: var(--secondary-80) transparent;
+}
+.scrollbar-secondary-90 {
+  scrollbar-color: var(--secondary-90) transparent;
+}
+.scrollbar-secondary-100 {
+  scrollbar-color: var(--secondary-100) transparent;
+}
+
+/* Orange Primary Scrollbar Thumb */
+.scrollbar-darkgreen-primary-10::-webkit-scrollbar-thumb {
+  background-color: var(--darkgreen-primary-10);
+}
+.scrollbar-darkgreen-primary-20::-webkit-scrollbar-thumb {
+  background-color: var(--darkgreen-primary-20);
+}
+.scrollbar-darkgreen-primary-30::-webkit-scrollbar-thumb {
+  background-color: var(--darkgreen-primary-30);
+}
+.scrollbar-darkgreen-primary-40::-webkit-scrollbar-thumb {
+  background-color: var(--darkgreen-primary-40);
+}
+.scrollbar-darkgreen-primary-50::-webkit-scrollbar-thumb {
+  background-color: var(--darkgreen-primary-50);
+}
+.scrollbar-darkgreen-primary-60::-webkit-scrollbar-thumb {
+  background-color: var(--darkgreen-primary-60);
+}
+.scrollbar-darkgreen-primary-70::-webkit-scrollbar-thumb {
+  background-color: var(--darkgreen-primary-70);
+}
+.scrollbar-darkgreen-primary-80::-webkit-scrollbar-thumb {
+  background-color: var(--darkgreen-primary-80);
+}
+.scrollbar-darkgreen-primary-90::-webkit-scrollbar-thumb {
+  background-color: var(--darkgreen-primary-90);
+}
+.scrollbar-darkgreen-primary-100::-webkit-scrollbar-thumb {
+  background-color: var(--darkgreen-primary-100);
+}
+
+.scrollbar-darkgreen-primary-10 {
+  scrollbar-color: var(--darkgreen-primary-10) transparent;
+}
+.scrollbar-darkgreen-primary-20 {
+  scrollbar-color: var(--darkgreen-primary-20) transparent;
+}
+.scrollbar-darkgreen-primary-30 {
+  scrollbar-color: var(--darkgreen-primary-30) transparent;
+}
+.scrollbar-darkgreen-primary-40 {
+  scrollbar-color: var(--darkgreen-primary-40) transparent;
+}
+.scrollbar-darkgreen-primary-50 {
+  scrollbar-color: var(--darkgreen-primary-50) transparent;
+}
+.scrollbar-darkgreen-primary-60 {
+  scrollbar-color: var(--darkgreen-primary-60) transparent;
+}
+.scrollbar-darkgreen-primary-70 {
+  scrollbar-color: var(--darkgreen-primary-70) transparent;
+}
+.scrollbar-darkgreen-primary-80 {
+  scrollbar-color: var(--darkgreen-primary-80) transparent;
+}
+.scrollbar-darkgreen-primary-90 {
+  scrollbar-color: var(--darkgreen-primary-90) transparent;
+}
+.scrollbar-darkgreen-primary-100 {
+  scrollbar-color: var(--darkgreen-primary-100) transparent;
+}
+
+/* And so on... */
+
+/* Auto-generated button color classes with hover, focus, and active states */
+
+/* --- yellow-primary --- */
+.button-yellow-primary-10 {
+  background-color: var(--yellow-primary-10);
+  color: var(--foreground);
+}
+.button-yellow-primary-10:hover,
+.button-yellow-primary-10:focus,
+.button-yellow-primary-10:active {
+  background-color: var(--yellow-primary-20);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-yellow-primary-20 {
+  background-color: var(--yellow-primary-20);
+  color: var(--foreground);
+}
+.button-yellow-primary-20:hover,
+.button-yellow-primary-20:focus,
+.button-yellow-primary-20:active {
+  background-color: var(--yellow-primary-30);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-yellow-primary-30 {
+  background-color: var(--yellow-primary-30);
+  color: var(--foreground);
+}
+.button-yellow-primary-30:hover,
+.button-yellow-primary-30:focus,
+.button-yellow-primary-30:active {
+  background-color: var(--yellow-primary-40);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-yellow-primary-40 {
+  background-color: var(--yellow-primary-40);
+  color: var(--foreground);
+}
+.button-yellow-primary-40:hover,
+.button-yellow-primary-40:focus,
+.button-yellow-primary-40:active {
+  background-color: var(--yellow-primary-100);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-yellow-primary-100 {
+  background-color: var(--yellow-primary-100);
+  color: var(--foreground);
+}
+.button-yellow-primary-100:hover,
+.button-yellow-primary-100:focus,
+.button-yellow-primary-100:active {
+  background-color: var(--yellow-primary-100);
+  opacity: 0.95;
+  transition: 0.2s ease-in-out;
+}
+
+/* --- primary-green --- */
+.button-primary-green-10 {
+  background-color: var(--primary-green-10);
+  color: var(--foreground);
+}
+.button-primary-green-10:hover,
+.button-primary-green-10:focus,
+.button-primary-green-10:active {
+  background-color: var(--primary-green-20);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-primary-green-20 {
+  background-color: var(--primary-green-20);
+  color: var(--foreground);
+}
+.button-primary-green-20:hover,
+.button-primary-green-20:focus,
+.button-primary-green-20:active {
+  background-color: var(--primary-green-30);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-primary-green-30 {
+  background-color: var(--primary-green-30);
+  color: var(--foreground);
+}
+.button-primary-green-30:hover,
+.button-primary-green-30:focus,
+.button-primary-green-30:active {
+  background-color: var(--primary-green-40);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-primary-green-40 {
+  background-color: var(--primary-green-40);
+  color: var(--foreground);
+}
+.button-primary-green-40:hover,
+.button-primary-green-40:focus,
+.button-primary-green-40:active {
+  background-color: var(--primary-green-100);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-primary-green-100 {
+  background-color: var(--primary-green-100);
+  color: var(--foreground);
+}
+.button-primary-green-100:hover,
+.button-primary-green-100:focus,
+.button-primary-green-100:active {
+  background-color: var(--primary-green-100);
+  opacity: 0.95;
+  transition: 0.2s ease-in-out;
+}
+
+/* --- red-primary --- */
+.button-red-primary-10 {
+  background-color: var(--red-primary-10);
+  color: var(--foreground);
+}
+.button-red-primary-10:hover,
+.button-red-primary-10:focus,
+.button-red-primary-10:active {
+  background-color: var(--red-primary-20);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-red-primary-20 {
+  background-color: var(--red-primary-20);
+  color: var(--foreground);
+}
+.button-red-primary-20:hover,
+.button-red-primary-20:focus,
+.button-red-primary-20:active {
+  background-color: var(--red-primary-30);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-red-primary-30 {
+  background-color: var(--red-primary-30);
+  color: var(--foreground);
+}
+.button-red-primary-30:hover,
+.button-red-primary-30:focus,
+.button-red-primary-30:active {
+  background-color: var(--red-primary-40);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-red-primary-40 {
+  background-color: var(--red-primary-40);
+  color: var(--foreground);
+}
+.button-red-primary-40:hover,
+.button-red-primary-40:focus,
+.button-red-primary-40:active {
+  background-color: var(--red-primary-100);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-red-primary-100 {
+  background-color: var(--red-primary-100);
+  color: var(--foreground);
+}
+.button-red-primary-100:hover,
+.button-red-primary-100:focus,
+.button-red-primary-100:active {
+  background-color: var(--red-primary-100);
+  opacity: 0.95;
+  transition: 0.2s ease-in-out;
+}
+
+/* --- dark-primary --- */
+.button-dark-primary-10 {
+  background-color: var(--dark-primary-10);
+  color: var(--foreground);
+}
+.button-dark-primary-10:hover,
+.button-dark-primary-10:focus,
+.button-dark-primary-10:active {
+  background-color: var(--dark-primary-20);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-dark-primary-20 {
+  background-color: var(--dark-primary-20);
+  color: var(--foreground);
+}
+.button-dark-primary-20:hover,
+.button-dark-primary-20:focus,
+.button-dark-primary-20:active {
+  background-color: var(--dark-primary-30);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-dark-primary-30 {
+  background-color: var(--dark-primary-30);
+  color: var(--foreground);
+}
+.button-dark-primary-30:hover,
+.button-dark-primary-30:focus,
+.button-dark-primary-30:active {
+  background-color: var(--dark-primary-40);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-dark-primary-40 {
+  background-color: var(--dark-primary-40);
+  color: var(--foreground);
+}
+.button-dark-primary-40:hover,
+.button-dark-primary-40:focus,
+.button-dark-primary-40:active {
+  background-color: var(--dark-primary-100);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-dark-primary-100 {
+  background-color: var(--dark-primary-100);
+  color: var(--foreground);
+}
+.button-dark-primary-100:hover,
+.button-dark-primary-100:focus,
+.button-dark-primary-100:active {
+  background-color: var(--dark-primary-100);
+  opacity: 0.95;
+  transition: 0.2s ease-in-out;
+}
+
+/* --- secondary --- */
+.button-secondary-10 {
+  background-color: var(--secondary-10);
+  color: var(--foreground);
+}
+.button-secondary-10:hover,
+.button-secondary-10:focus,
+.button-secondary-10:active {
+  background-color: var(--secondary-20);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-secondary-20 {
+  background-color: var(--secondary-20);
+  color: var(--foreground);
+}
+.button-secondary-20:hover,
+.button-secondary-20:focus,
+.button-secondary-20:active {
+  background-color: var(--secondary-30);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-secondary-30 {
+  background-color: var(--secondary-30);
+  color: var(--foreground);
+}
+.button-secondary-30:hover,
+.button-secondary-30:focus,
+.button-secondary-30:active {
+  background-color: var(--secondary-40);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-secondary-40 {
+  background-color: var(--secondary-40);
+  color: var(--foreground);
+}
+.button-secondary-40:hover,
+.button-secondary-40:focus,
+.button-secondary-40:active {
+  background-color: var(--secondary-100);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-secondary-100 {
+  background-color: var(--secondary-100);
+  color: var(--foreground);
+}
+.button-secondary-100:hover,
+.button-secondary-100:focus,
+.button-secondary-100:active {
+  background-color: var(--secondary-100);
+  opacity: 0.95;
+  transition: 0.2s ease-in-out;
+}
+
+/* --- darkgreen-primary --- */
+.button-darkgreen-primary-10 {
+  background-color: var(--darkgreen-primary-10);
+  color: var(--foreground);
+}
+.button-darkgreen-primary-10:hover,
+.button-darkgreen-primary-10:focus,
+.button-darkgreen-primary-10:active {
+  background-color: var(--darkgreen-primary-20);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-darkgreen-primary-20 {
+  background-color: var(--darkgreen-primary-20);
+  color: var(--foreground);
+}
+.button-darkgreen-primary-20:hover,
+.button-darkgreen-primary-20:focus,
+.button-darkgreen-primary-20:active {
+  background-color: var(--darkgreen-primary-30);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-darkgreen-primary-30 {
+  background-color: var(--darkgreen-primary-30);
+  color: var(--foreground);
+}
+.button-darkgreen-primary-30:hover,
+.button-darkgreen-primary-30:focus,
+.button-darkgreen-primary-30:active {
+  background-color: var(--darkgreen-primary-40);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-darkgreen-primary-40 {
+  background-color: var(--darkgreen-primary-40);
+  color: var(--foreground);
+}
+.button-darkgreen-primary-40:hover,
+.button-darkgreen-primary-40:focus,
+.button-darkgreen-primary-40:active {
+  background-color: var(--darkgreen-primary-100);
+  opacity: 0.9;
+  transition: 0.2s ease-in-out;
+}
+.button-darkgreen-primary-100 {
+  background-color: var(--darkgreen-primary-100);
+  color: var(--foreground);
+}
+.button-darkgreen-primary-100:hover,
+.button-darkgreen-primary-100:focus,
+.button-darkgreen-primary-100:active {
+  background-color: var(--darkgreen-primary-100);
+  opacity: 0.95;
+  transition: 0.2s ease-in-out;
+}
+
+/* Gradient Text  */
+.gradient-text {
+  background: linear-gradient(to right, yellow, darkgreen);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
